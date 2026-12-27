@@ -79,4 +79,4 @@ jobs:
         with:
           name: hc5962-lede-firmware
           path: bin/targets/ramips/mt7621/
-          retention-days: 14name: Build HC5962 OpenWrt
+          retention-days: 14
